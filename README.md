@@ -1,16 +1,24 @@
-## Hi there 👋
+# Иван Князев
 
-<!--
-**4berg7kreinevilvolsp18th0/4berg7kreinevilvolsp18th0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Инженер и разработчик · Владивосток**
 
-Here are some ideas to get you started:
+Работаю с экологическими и гидрометеорологическими данными. Пишу инструменты для обработки таблиц, строю карты, разрабатываю веб-сервисы. Инженер ДВНИГМИ и магистрант ДВФУ по прикладной гидрометеорологии и ИИ и математическому моделированию.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Открытые проекты
+
+| Проект | Что можно посмотреть |
+| --- | --- |
+| [Платформа обращений ОСС](https://github.com/4berg7kreinevilvolsp18th0/Saitt-OSESE) | Веб-сервис для студенческих обращений с формами, административной частью и экспортом. Next.js, TypeScript, FastAPI и Supabase. |
+| [PM₂.₅ во Вьетнаме](https://github.com/4berg7kreinevilvolsp18th0/pm25-vietnam-benchmark) | Исследовательский бенчмарк оценки загрязнения воздуха по спутниковым и метеоданным. Python, Random Forest, XGBoost и SHAP. |
+| [Климатический профиль Якутии](https://github.com/4berg7kreinevilvolsp18th0/yakutia_profile_climate) | Материалы проекта по анализу климата региона. |
+| [Сайт Студсовета ИМО](https://github.com/4berg7kreinevilvolsp18th0/IMO-Site) | Сайт студенческой команды. [Морское оформление](https://github.com/4berg7kreinevilvolsp18th0/IMO-Site-Ocean-Classic) и [нео-брутализм](https://github.com/4berg7kreinevilvolsp18th0/IMO-Site-Neobrutalism) показывают два подхода к одному содержанию. |
+
+## За пределами GitHub
+
+- **Шымкент.** 858 измерений городских почв, сравнение XRF и AAS, пространственный анализ в ArcGIS и оценка потенциального воздействия с IEUBK 2.0.
+- **ДВМетео.** Внутренний портал с конвейером подготовки климатических данных ERA5.
+- **Студенческие проекты.** Образовательные квизы, сайт выборов ИМО и инструменты для работы с инфраструктурными обращениями.
+
+**Стек** · Python, pandas, FastAPI, Excel и Google Sheets, TypeScript, SvelteKit, React / Next.js, Flutter, ArcGIS.
+
+**Связь** · [Написать на почту](mailto:ivanknyazev333@gmail.com)
